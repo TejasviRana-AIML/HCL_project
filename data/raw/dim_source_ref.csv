@@ -1,0 +1,6 @@
+source_id,source_name,channel_group,commission_pct
+1,Direct Website,Direct,0.0
+2,Online Travel Agent,OTA,18.0
+3,Corporate,B2B,5.0
+4,Travel Agent,B2B,12.0
+5,Walk-In / Phone,Offline,0.0

@@ -1,0 +1,6 @@
+room_id,room_code,room_type,max_occupancy,base_rate
+1,STD,Standard,2,95.0
+2,DLX,Deluxe,3,140.0
+3,EXE,Executive,2,185.0
+4,FAM,Family,4,210.0
+5,SUI,Suite,5,290.0
