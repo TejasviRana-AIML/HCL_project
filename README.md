@@ -11,7 +11,7 @@
 ## Phase Progress
 - [x] **Phase 0 — Repo Setup:** Folder structure and `.gitignore` created.
 - [x] **Phase 1 — Documents:** Problem statement, 4 measurable objectives, 5 business questions, KPI definitions, synopsis, SRS (`FR`/`NFR`), data dictionary, star-schema diagram, assumptions, and demo video script.
-- [ ] **Phase 2 — Synthetic Data Generation**
+- [x] **Phase 2 — Synthetic Data Generation:** `src/generate_data.py` created and executed (seed `2027`, `61,500` raw rows = `60,000` base + `1,500` duplicates, `7.42 MB`).
 - [ ] **Phase 3 — Cleaning, Quarantine & Star-Schema Export**
 - [ ] **Phase 4 — SQL (SQLite Verification + Oracle SQL Scripts & Reconciliation)**
 - [ ] **Phase 5 — Analysis Charts, Notebook & Insights**
