@@ -1,0 +1,2 @@
+total_clean_reservations,checked_out_reservations,cancelled_reservations,no_show_reservations,cancellation_rate,no_show_rate,avg_lead_time_days,avg_length_of_stay,adr_checked_out,realised_revenue,lost_revenue_cancelled
+58440,40993,15919,1528,0.272399,0.026146,46.2,3.42,191.92,26083318.14,11681324.04
