@@ -1,0 +1,8 @@
+issue,rule_applied,rows_affected
+duplicate_reservation_id,Keep first reservation_id; move duplicates to duplicates_removed.csv,1500
+inconsistent_text,Trim extra spaces and normalize canonical casing across text fields,3600
+missing_country,Impute missing or blank country as 'Unknown' (0 rows dropped),2400
+zero_night_stay,Quarantine rows with nights <= 0 or null,720
+negative_lead_time,Quarantine rows where arrival_date < booking_date,300
+invalid_daily_rate,"Quarantine rows with daily_rate <= 0, null, or > 2000",300
+invalid_cancellation_date,Quarantine inconsistent cancellation_date vs status/arrival,240
