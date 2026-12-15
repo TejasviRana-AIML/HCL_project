@@ -1,0 +1,27 @@
+# Project 20: Hotel Booking and Cancellation Analysis
+
+> **Synthetic Data Notice:** All data in this repository is **100% synthetic** (generated with fixed seed `2027` for Jan 2023 – Dec 2025 across City Hotel, Resort Hotel, and Airport Hotel). It follows the schema and patterns of the public *Hotel Booking Demand* dataset for educational verification, so insights reflect simulated patterns rather than real-world hotel operations.
+
+## Project Card
+- **Project No.:** 20
+- **Domain:** Travel, Transport and Food
+- **Core Focus:** Python lead-time features; SQL cancellation-rate queries; Power BI booking dashboard (+ Streamlit quick demo)
+- **Tools:** Python 3.12 (`pandas`, `numpy`, `matplotlib`, `pytest`, `streamlit`), SQLite (local verification), Oracle SQL (final scripts), Power BI Desktop, Git
+
+## Phase Progress
+- [x] **Phase 0 — Repo Setup:** Folder structure and `.gitignore` created.
+- [x] **Phase 1 — Documents:** Problem statement, 4 measurable objectives, 5 business questions, KPI definitions, synopsis, SRS (`FR`/`NFR`), data dictionary, star-schema diagram, assumptions, and demo video script.
+- [ ] **Phase 2 — Synthetic Data Generation**
+- [ ] **Phase 3 — Cleaning, Quarantine & Star-Schema Export**
+- [ ] **Phase 4 — SQL (SQLite Verification + Oracle SQL Scripts & Reconciliation)**
+- [ ] **Phase 5 — Analysis Charts, Notebook & Insights**
+- [ ] **Phase 6 — Automated Tests (`pytest`)**
+- [ ] **Phase 7 — Streamlit Interactive App**
+- [ ] **Phase 8 — Power BI DAX & Build Guide**
+
+## Documentation Index
+- [Overview, Business Questions, KPIs & Assumptions](docs/01_project_overview_and_kpis.md)
+- [Software Requirements Specification (SRS)](docs/02_srs.md)
+- [Data Dictionary](docs/03_data_dictionary.md)
+- [Star-Schema Architecture](docs/04_star_schema.md)
+- [Demo Video Script](docs/05_demo_video_script.md)
