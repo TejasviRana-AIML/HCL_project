@@ -1,0 +1,6 @@
+lead_time_band,band_order,total_reservations,cancelled_reservations,cancellation_rate,avg_lead_time_days,avg_nights,lost_revenue_cancelled,adr_checked_out
+0-3 days,1,4238,439,0.103587,1.68,2.31,170041.97,173.0
+4-14 days,2,12417,1917,0.154385,8.7,2.62,870852.53,180.39
+15-45 days,3,19835,4930,0.248551,27.95,3.27,3069265.95,189.32
+46-120 days,4,17498,6526,0.372957,73.66,4.06,5387512.86,201.3
+121+ days,5,4452,2107,0.47327,166.55,4.85,2183650.73,209.9

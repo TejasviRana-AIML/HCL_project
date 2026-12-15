@@ -1,0 +1,16 @@
+lead_time_band,source_name,deposit_type,customer_type,prior_cancel_status,reservation_count,cancelled_count,segment_cancel_rate,overall_cancel_rate,rate_vs_overall_diff,lost_revenue_cancelled
+121+ days,Online Travel Agent,No Deposit,Transient,Prior Cancel >= 1,147,129,0.877551,0.272399,0.605152,140471.94
+46-120 days,Online Travel Agent,No Deposit,Transient,Prior Cancel >= 1,503,392,0.779324,0.272399,0.506925,303681.23
+121+ days,Direct Website,No Deposit,Transient,Prior Cancel >= 1,67,51,0.761194,0.272399,0.488795,62559.1
+46-120 days,Online Travel Agent,Refundable,Transient,Prior Cancel >= 1,70,53,0.757143,0.272399,0.484744,35837.28
+46-120 days,Travel Agent,No Deposit,Transient,Prior Cancel >= 1,141,104,0.737589,0.272399,0.46519,94191.45
+46-120 days,Online Travel Agent,No Deposit,Group,Prior Cancel >= 1,53,39,0.735849,0.272399,0.46345,27515.31
+46-120 days,Online Travel Agent,No Deposit,Transient-Party,Prior Cancel >= 1,138,100,0.724638,0.272399,0.452239,79571.51
+15-45 days,Online Travel Agent,No Deposit,Transient,Prior Cancel >= 1,570,372,0.652632,0.272399,0.380233,240242.32
+46-120 days,Online Travel Agent,No Deposit,Contract,Prior Cancel >= 1,99,64,0.646465,0.272399,0.374066,41866.81
+15-45 days,Online Travel Agent,No Deposit,Contract,Prior Cancel >= 1,84,52,0.619048,0.272399,0.346649,41108.25
+46-120 days,Direct Website,No Deposit,Transient,Prior Cancel >= 1,261,160,0.613027,0.272399,0.340628,134332.53
+121+ days,Online Travel Agent,No Deposit,Transient,Prior Cancel = 0,915,534,0.583607,0.272399,0.311208,525613.83
+15-45 days,Online Travel Agent,No Deposit,Transient-Party,Prior Cancel >= 1,129,74,0.573643,0.272399,0.301244,47140.24
+121+ days,Online Travel Agent,No Deposit,Transient-Party,Prior Cancel = 0,239,135,0.564854,0.272399,0.292455,148410.36
+15-45 days,Travel Agent,No Deposit,Transient,Prior Cancel >= 1,121,68,0.561983,0.272399,0.289584,42137.16

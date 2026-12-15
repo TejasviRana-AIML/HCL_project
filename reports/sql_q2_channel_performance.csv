@@ -1,0 +1,6 @@
+source_name,channel_group,commission_pct,total_reservations,cancelled_reservations,cancellation_rate,avg_lead_time_days,realised_revenue,net_revenue_after_commission,adr_checked_out
+Online Travel Agent,OTA,18.0,25964,9359,0.360461,48.8,10073946.86,8260636.43,191.45
+Travel Agent,B2B,12.0,6451,1842,0.285537,49.26,2836359.08,2495995.99,194.43
+Direct Website,Direct,0.0,13827,2902,0.209879,48.84,6691695.37,6691695.37,191.46
+Corporate,B2B,5.0,8116,1475,0.18174,48.34,4102293.09,3897178.44,191.79
+Walk-In / Phone,Offline,0.0,4082,341,0.083537,11.6,2379023.74,2379023.74,192.43

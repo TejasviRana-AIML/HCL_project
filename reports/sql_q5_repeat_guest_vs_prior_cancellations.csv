@@ -1,0 +1,5 @@
+guest_loyalty_segment,prior_cancel_flag,total_reservations,cancelled_reservations,cancellation_rate,avg_lead_time_days,lost_revenue_cancelled
+First-Time Guest,Has Prior Cancellations,1566,815,0.520434,46.51,579943.71
+Repeat Guest,Has Prior Cancellations,6067,3050,0.50272,46.69,2170670.41
+First-Time Guest,No Prior Cancellations,10075,2933,0.291117,45.91,2164285.92
+Repeat Guest,No Prior Cancellations,40732,9121,0.223927,46.19,6766424.0

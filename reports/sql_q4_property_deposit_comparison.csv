@@ -1,0 +1,10 @@
+property_name,deposit_type,total_reservations,cancelled_reservations,cancellation_rate,realised_revenue,adr_checked_out
+Airport Hotel,No Deposit,8613,1766,0.205039,1689919.25,154.91
+Airport Hotel,Refundable,1197,162,0.135338,249066.39,152.8
+Airport Hotel,Non Refund,1913,109,0.056979,434292.89,153.79
+City Hotel,No Deposit,20700,6509,0.314444,6552643.03,173.23
+City Hotel,Refundable,2736,663,0.242325,961399.37,169.74
+City Hotel,Non Refund,4510,513,0.113747,1875026.46,174.63
+Resort Hotel,No Deposit,13817,5159,0.373381,9812147.21,216.29
+Resort Hotel,Refundable,1898,549,0.289252,1566620.53,214.93
+Resort Hotel,Non Refund,3056,489,0.160013,2942203.01,215.31
