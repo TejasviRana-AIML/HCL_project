@@ -1,0 +1,9 @@
+test_case,status,duration_sec,details
+test_zero_night_stays,PASS,0.0322,
+test_missing_country,PASS,0.0380,
+test_duplicate_bookings,PASS,0.0403,
+test_negative_lead_time_and_invalid_rate_quarantined,PASS,0.0156,
+test_row_accounting_and_no_orphan_keys,PASS,0.1907,
+test_adr_excludes_cancelled_and_noshow,PASS,0.0019,
+test_lead_time_features_and_bands,PASS,0.0198,
+test_python_sql_reconciliation_zero_diff,PASS,0.0010,
