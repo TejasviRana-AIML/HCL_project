@@ -16,7 +16,7 @@
 - [x] **Phase 4 — SQL (SQLite Verification + Oracle SQL Scripts & Reconciliation):** Checked on SQLite (`sql/run_sqlite_pipeline.py`, `46` slices reconciled with `0.000000` max diff in `reports/reconciliation.csv`); Oracle scripts prepared in `sql/oracle/` (not yet executed on an Oracle instance).
 - [x] **Phase 5 — Analysis Charts, Notebook & Insights:** `src/analyze_bookings.py` (`5` charts in `reports/`), executed `notebooks/hotel_booking_analysis.ipynb`, and `reports/insights_summary.md` (`27.24%` cancel rate, `$191.92` Checked-Out ADR, `$26.08M` realised revenue).
 - [x] **Phase 6 — Automated Tests (`pytest`):** `tests/test_pipeline.py` (`8/8` cases `PASS`, covering zero-night stays, missing country, duplicates, Checked-Out ADR, and reconciliation; saved `reports/test_results.csv`).
-- [ ] **Phase 7 — Streamlit Interactive App**
+- [x] **Phase 7 — Streamlit Interactive App:** `app/streamlit_app.py` verified via `AppTest` (`3` sidebar filters, `4` KPI tiles, `3` charts, synthetic-data caption).
 - [ ] **Phase 8 — Power BI DAX & Build Guide**
 
 ## Documentation Index
